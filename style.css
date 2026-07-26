@@ -1,0 +1,24 @@
+body{
+font-family:Arial,sans-serif;background:#111;color:white;margin:0;
+}
+.app{max-width:500px;margin:auto;padding:20px}
+.card{
+background:#222;border-radius:18px;padding:18px;margin-bottom:15px;
+}
+input,select,button{
+width:100%;padding:12px;margin:6px 0;border-radius:10px;border:0;font-size:16px;box-sizing:border-box;
+}
+input[type="month"], input[type="date"]{
+background:#333;color:white;
+}
+button{cursor:pointer;border-radius:10px;font-weight:bold;}
+.btn-primary{background:#007aff;color:white;}
+.btn-primary:hover{background:#0056b3;}
+.btn-delete{background:#e74c3c;color:white;padding:6px 12px;width:auto;font-size:14px;margin:0;}
+#total{font-size:34px;font-weight:bold;color:#4cd964;}
+.sub-info{color:#aaa;font-size:14px;margin-top:4px;}
+.shift-item{
+display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #333;
+}
+.shift-info{font-size:14px;line-height:1.5;}
+.info-note{color:#ffcc00;font-size:13px;margin:6px 0;}
